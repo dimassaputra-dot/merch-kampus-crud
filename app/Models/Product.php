@@ -26,6 +26,15 @@ class Product extends Model
     // CATATAN KELAS: $fillable sengaja belum diisi.
     // Pada bagian Create, mahasiswa akan menemui MassAssignmentException
     // lalu memperbaikinya di sini.
+    protected $fillable = [
+    'name',
+    'slug',
+    'category',
+    'price',
+    'stock',
+    'description',
+    'is_featured',
+];
 
     /**
      * Inisial nama produk (dipakai pada thumbnail), misalnya "Jaket Almamater" => "JA".
